@@ -82,7 +82,7 @@ Power BI Desktop · Power Query (limpieza y transformación) · DAX (medidas, ta
 
 | Archivo | Contenido |
 |---|---|
-| `proyecto Final-Vögeli Romina Belén.pbix` | Tablero de Power BI |
+| `Proyecto POWER BI.pbix` | Tablero de Power BI |
 | `Base de ventas (1).xlsx` | Tablas Producto, Cliente, Vendedor y Ventas |
 | `Territorio (1).txt` | Tabla de territorios con coordenadas |
 | `capturas/` | Imágenes de las páginas del tablero |
